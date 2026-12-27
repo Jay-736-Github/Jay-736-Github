@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 138" width="100%" height="138" role="img" aria-label="Production Engineering KPI Dashboard">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#0b0f17" />
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1 -->
+  <g transform="translate(0, 0)">
+    <rect x="0.5" y="0.5" width="285" height="137" rx="12" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1" />
+    <rect x="20" y="0" width="60" height="2.5" rx="1.25" fill="#38bdf8" />
+    <text x="22" y="34" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.2">AGENT LATENCY</text>
+    <text x="22" y="76" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="32" font-weight="700" letter-spacing="-0.6">5&#215; faster</text>
+    <text x="22" y="102" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600">691s &#8594; 139s</text>
+    <text x="22" y="121" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="11.5">Langfuse tracing &amp; search caps</text>
+  </g>
+
+  <!-- Card 2 -->
+  <g transform="translate(305, 0)">
+    <rect x="0.5" y="0.5" width="285" height="137" rx="12" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1" />
+    <rect x="20" y="0" width="60" height="2.5" rx="1.25" fill="#2dd4bf" />
+    <text x="22" y="34" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.2">MODEL COST</text>
+    <text x="22" y="76" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="32" font-weight="700" letter-spacing="-0.6">2.5&#215; lower</text>
+    <text x="22" y="102" fill="#2dd4bf" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600">$42.55 &#8594; $16.78</text>
+    <text x="22" y="121" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="11.5">Eval-gated Bedrock &#8594; Cerebras</text>
+  </g>
+
+  <!-- Card 3 -->
+  <g transform="translate(610, 0)">
+    <rect x="0.5" y="0.5" width="285" height="137" rx="12" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1" />
+    <rect x="20" y="0" width="60" height="2.5" rx="1.25" fill="#818cf8" />
+    <text x="22" y="34" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.2">ML FORECASTING</text>
+    <text x="22" y="76" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="32" font-weight="700" letter-spacing="-0.6">0.78 AUC</text>
+    <text x="22" y="102" fill="#a5b4fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600">0.56 &#8594; 0.78 ROC-AUC</text>
+    <text x="22" y="121" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="11.5">LightGBM on 2M+ time-series rows</text>
+  </g>
+
+  <!-- Card 4 -->
+  <g transform="translate(915, 0)">
+    <rect x="0.5" y="0.5" width="285" height="137" rx="12" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1" />
+    <rect x="20" y="0" width="60" height="2.5" rx="1.25" fill="#f59e0b" />
+    <text x="22" y="34" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.2">PRODUCTION SCALE</text>
+    <text x="22" y="76" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="32" font-weight="700" letter-spacing="-0.6">2 Live Plants</text>
+    <text x="22" y="102" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600">$46–48K est. savings</text>
+    <text x="22" y="121" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="11.5">150+ automated tests &#183; RBAC</text>
+  </g>
+</svg>
