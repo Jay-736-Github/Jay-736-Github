@@ -111,9 +111,10 @@ flowchart LR
 ## Activity Metrics
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Jay-736-Github&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b0f17&title_color=2dd4bf&icon_color=38bdf8&text_color=cbd5e1" alt="GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jay-736-Github&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b0f17&title_color=2dd4bf&text_color=cbd5e1" alt="Top Languages" />
+  <img src="./assets/activity.svg" width="100%" alt="GitHub Overview and Top Languages" />
 </div>
+
+<br />
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=Jay-736-Github&theme=tokyonight&hide_border=true&background=0b0f17&ring=2dd4bf&fire=38bdf8&currStreakLabel=2dd4bf&sideLabels=94a3b8&dates=64748b" alt="GitHub Streak" />
