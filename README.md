@@ -47,12 +47,13 @@
     <td width="50%" valign="top">
       <h3>🌐 Open-Source Activity</h3>
       <p>
-        Active contributor to <a href="https://github.com/neul-labs/fastagentic"><code>neul-labs/fastagentic</code></a> (FastAPI + MCP + A2A runtime for production agents):
+        Contributor to <a href="https://github.com/neul-labs/fastagentic"><code>neul-labs/fastagentic</code></a> &amp; <a href="https://github.com/ozkanerbatuhan/energy-direction-agent"><code>energy-direction-agent</code></a>:
       </p>
       <ul>
-        <li><a href="https://github.com/neul-labs/fastagentic/pull/141"><b>PR #141</b></a> — Added <code>retry</code>, <code>timeout</code> &amp; <code>circuit_breaker</code> to <code>@agent_endpoint</code> with <code>on_retry</code> hooks &amp; 502/503/504 mapping.</li>
-        <li><a href="https://github.com/neul-labs/fastagentic/pull/110"><b>PR #110</b></a> — Added LangGraph <code>stream_mode="messages"</code> &amp; multi-mode token + checkpoint streaming.</li>
-        <li><a href="https://github.com/neul-labs/fastagentic/pull/106"><b>PR #106</b></a> — Evicted idle rate-limit buckets &amp; switched windows to <code>time.monotonic()</code>.</li>
+        <li>✅ <a href="https://github.com/neul-labs/fastagentic/pull/110"><b>fastagentic#110</b></a> <i>(merged)</i> — LangGraph <code>stream_mode="messages"</code> &amp; multi-mode streaming.</li>
+        <li>✅ <a href="https://github.com/neul-labs/fastagentic/pull/106"><b>fastagentic#106</b></a> <i>(merged)</i> — Idle rate-limit bucket eviction &amp; <code>time.monotonic()</code>.</li>
+        <li>🔄 <a href="https://github.com/ozkanerbatuhan/energy-direction-agent/pull/64"><b>energy-direction-agent#64</b></a> <i>(open)</i> — Typed Pydantic response models for <code>/docs</code>.</li>
+        <li>🔄 <a href="https://github.com/neul-labs/fastagentic/pull/141"><b>fastagentic#141</b></a> <i>(open)</i> — <code>retry</code>, <code>timeout</code> &amp; <code>circuit_breaker</code> on <code>@agent_endpoint</code>.</li>
       </ul>
     </td>
   </tr>
